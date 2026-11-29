@@ -72,25 +72,25 @@ Kode contoh memilih angka terakhir pada bagian yang sedang diproses sebagai
 pivot.
 
 ## 3. Metode Pengujian
-- Ukuran data: 1.000, 2.500, 4.000, dan 5.000 angka.
+- Ukuran data: Angka satuan.
 - Angka dibuat secara acak.
 - Setiap ukuran diuji 5 kali; waktu yang dicatat adalah rata-ratanya.
 - Semua program memakai ukuran data, cara membuat angka, dan timer yang sama.
 - Program mencetak `OK` jika angka setelah sorting sudah urut.
 - Waktu diukur dengan fungsi `clock()` dari bahasa C.
 
-Kompilasi menggunakan GCC atau MinGW:
+Kompilasi menggunakan GCC:
 ```text
-gcc -O2 bubble_sort.c -o bubble_sort.exe
-gcc -O2 merge_sort.c -o merge_sort.exe
-gcc -O2 quick_sort.c -o quick_sort.exe
+gcc -O2 bubble_sort.c -o bubble_sort
+gcc -O2 merge_sort.c -o merge_sort
+gcc -O2 quick_sort.c -o quick_sort
 ```
 
 Jalankan satu per satu:
 ```text
-bubble_sort.exe
-merge_sort.exe
-quick_sort.exe
+bubble_sort
+merge_sort
+quick_sort
 ```
 Program mencetak CSV. Salin kolom `waktu_rata2_detik` ke tabel hasil. Jalankan
 semua program di komputer yang sama agar perbandingannya adil.
@@ -101,10 +101,9 @@ karena waktu tergantung pada komputer yang digunakan.
 
 | Jumlah angka | Bubble Sort (detik) | Merge Sort (detik) | Quick Sort (detik) | Status hasil |
 |---:|---:|---:|---:|:---:|
-| 1.000 | - | - | - | - |
-| 2.500 | - | - | - | - |
-| 4.000 | - | - | - | - |
-| 5.000 | - | - | - | - |
+| 5 | - | - | - | - |
+| 5 | - | - | - | - |
+| 5 | - | - | - | - |
 
 `Status hasil` diisi `OK` jika ketiga program berhasil mengurutkan data.
 
@@ -156,9 +155,3 @@ digunakan.
   memakai memori tambahan.
 - Gunakan **Quick Sort** jika menginginkan sorting yang biasanya cepat dan
   penggunaan memori tambahan yang relatif kecil.
-
-## 9. Berkas Program
-- `bubble_sort.c` — program pengujian Bubble Sort.
-- `merge_sort.c` — program pengujian Merge Sort.
-- `quick_sort.c` — program pengujian Quick Sort.
-
