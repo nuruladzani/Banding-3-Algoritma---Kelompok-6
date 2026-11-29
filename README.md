@@ -17,7 +17,8 @@ Laporan ini membandingkan tiga algoritma untuk mengurutkan angka dari yang
 terkecil ke terbesar:
   1. Bubble Sort
   2. Merge Sort
-  3. Quick Sort
+  3. Quick Sort <br>
+
 Ketiganya menerima jenis data dan ukuran data yang sama. Kita memeriksa apakah hasilnya benar, lalu membandingkan waktu yang dibutuhkan.
 
 ## 2. Contoh Cara Kerja
