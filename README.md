@@ -1,4 +1,4 @@
-# LAPORAN ALGORITMA (KELOMPOK 6 / 3B) yunggg
+# LAPORAN ALGORITMA (KELOMPOK 6 / 3B) tes enay
 **Nama Kelompok :** Kelompok 6 <br>
 **Kelas :** 3B <br>
 **Anggota Kelompok :** 
