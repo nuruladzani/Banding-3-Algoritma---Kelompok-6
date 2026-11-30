@@ -1,5 +1,4 @@
 # LAPORAN ALGORITMA
-## MEMBANDINGKAN 3 ALGORITMA
 **Nama Kelompok :** Kelompok 6 <br>
 **Kelas :** 3B <br>
 **Anggota Kelompok :** 
