@@ -1,4 +1,4 @@
-# LAPORAN ALGORITMA
+# LAPORAN ALGORITMA 9KELOMPOK 6 / 3B)
 **Nama Kelompok :** Kelompok 6 <br>
 **Kelas :** 3B <br>
 **Anggota Kelompok :** 
@@ -9,7 +9,7 @@
 5. Nayla Dwi Maharani (1251170145)
 6. Hisyam Habiburrahman (1251170170)
 
-# Laporan Perbandingan Algoritma Sorting Angka Menggunakan Bahasa C
+# Perbandingan Algoritma Sorting Angka Menggunakan Bahasa C
 
 ## 1. Tujuan
 Membandingkan algoritma Bubble Sort, Merge Sort, dan Quick Sort dalam mengurutkan angka berdasarkan hasil pengurutan, waktu eksekusi, dan penggunaan memori tambahan.
