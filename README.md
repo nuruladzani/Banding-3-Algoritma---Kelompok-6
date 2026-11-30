@@ -1,4 +1,4 @@
-# LAPORAN ALGORITMA (KELOMPOK 6 / 3B) tes enay
+# LAPORAN ALGORITMA (KELOMPOK 6 / 3B) 
 **Nama Kelompok :** Kelompok 6 <br>
 **Kelas :** 3B <br>
 **Anggota Kelompok :** 
@@ -34,7 +34,7 @@ Program dibuat menggunakan bahasa C dengan data awal:
 | Quick Sort | - | - | - |
 
 ## 6. Analisis dan Perbandingan
-Ketiga algoritma digunakan untuk mengurutkan data angka yang sama. Hasil pengurutan dibandingkan untuk memastikan setiap algoritma menghasilkan urutan yang benar. Waktu eksekusi dan penggunaan memori tambahan dicatat dari hasil pengujian program.
+Ketiga algoritma digunakan untuk mengurutkan data angka yang sama. Hasil pengurutan dibandingkan untuk memastikan setiap algoritma menghasilkan urutan yang benar. Waktu eksekusi dan penggunaan memori tambahan dicatat dari hasil pengujian program.  
 
 Karena jumlah data hanya enam angka, waktu eksekusinya mungkin sangat kecil sehingga belum cukup untuk menentukan algoritma yang paling efisien secara umum.
 
