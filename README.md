@@ -22,7 +22,7 @@ Membandingkan algoritma Bubble Sort, Merge Sort, dan Quick Sort dalam mengurutka
 ## 3. Kode Program
 Program dibuat menggunakan bahasa C dengan data awal:
 
-``text
+``
 1, 2, 3, 4, 5, 8
 ``
 
