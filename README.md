@@ -1,4 +1,4 @@
-# LAPORAN ALGORITMA 9KELOMPOK 6 / 3B)
+# LAPORAN ALGORITMA (KELOMPOK 6 / 3B)
 **Nama Kelompok :** Kelompok 6 <br>
 **Kelas :** 3B <br>
 **Anggota Kelompok :** 
