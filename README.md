@@ -38,7 +38,7 @@ Ketiga algoritma digunakan untuk mengurutkan data angka yang sama. Hasil penguru
 
 Karena jumlah data hanya enam angka, waktu eksekusinya mungkin sangat kecil sehingga belum cukup untuk menentukan algoritma yang paling efisien secara umum.
 
-## 7. Analisis dan Kesimpulan
+## 7. Kesimpulan
 Ketiga algoritma dapat digunakan untuk mengurutkan angka dari kecil ke besar. Perbandingan waktu eksekusi dan penggunaan memori berdasarkan data pengujian dapat digunakan untuk melihat perbedaan ketiganya. Untuk memperoleh perbandingan yang lebih jelas, pengujian dapat dilakukan dengan jumlah data yang lebih banyak.
 
 ## 8. Rekomendasi
