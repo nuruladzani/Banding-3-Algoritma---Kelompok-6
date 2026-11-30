@@ -1,4 +1,4 @@
-# LAPORAN ALGORITMA (KELOMPOK 6 / 3B) RARARARARARA
+# LAPORAN ALGORITMA (KELOMPOK 6 / 3B) apa yuy
 **Nama Kelompok :** Kelompok 6 <br>
 **Kelas :** 3B <br>
 **Anggota Kelompok :** 
