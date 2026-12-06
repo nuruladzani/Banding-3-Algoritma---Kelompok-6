@@ -12,34 +12,32 @@
 # Perbandingan Algoritma Sorting Angka Menggunakan Bahasa C
 
 ## 1. Tujuan
-Membandingkan algoritma Bubble Sort, Merge Sort, dan Quick Sort dalam mengurutkan angka berdasarkan hasil pengurutan, waktu eksekusi, dan penggunaan memori tambahan.
+Membandingkan algoritma Bubble Sort, Selection Sort, dan Insertion Sort dalam mengurutkan angka berdasarkan hasil pengurutan, waktu eksekusi, dan penggunaan memori tambahan.
 
 ## 2. Algoritma yang Digunakan
-- Bubble Sort: Membandingkan angka yang bersebelahan dan menukarnya jika belum berurutan.
-- Merge Sort: Membagi data menjadi bagian kecil, mengurutkannya, lalu menggabungkannya kembali.
-- Quick Sort: Memilih angka sebagai pivot, lalu membagi data berdasarkan angka yang lebih kecil dan lebih besar dari pivot.
+- Bubble Sort: Algoritma untuk mengurutkan angka dengan cara membandingkan dua angka yang bersebelahan.
+- Selection Sort: Algoritma yang mengurutkan angka dengan cara mencari angka terkecil terlebih dahulu.
+- Insertion Sort: Algortima yang mengurutkan angka dengan cara mengambil satu angka, kemudian memasukkannya ke posisi yang benar.
 
 ## 3. Kode Program
 Program dibuat menggunakan bahasa C dengan data awal:
 
 ``
-1, 2, 3, 4, 5, 8
+65, 79, 90, 75, 98, 70, 40, 100, 80, 95
 ``
 
-## 4. Hasil Pengujian
-| Algoritma | Hasil Sorting | Eksekusi Waktu | Penggunaan Memori |
-|---:|---:|---:|---:|
-| Bubbler Sort | - | - | - |
-| Merge Sort | - | - | - |
-| Quick Sort | - | - | - |
+## 5. Hasil Pengujian
+| Algoritma | Waktu Eksekusi | Penggunaan Memori |
+|---:|---:|---:|
+| Bubble Sort | 0.00000300 detik | 80 byte |
+| Selection Sort | 0.00000200 detik | 84 byte | 
+| Insertion Sort | 0.00000300 detik | 80 byte | 
 
 ## 6. Analisis dan Perbandingan
-Ketiga algoritma digunakan untuk mengurutkan data angka yang sama. Hasil pengurutan dibandingkan untuk memastikan setiap algoritma menghasilkan urutan yang benar. Waktu eksekusi dan penggunaan memori tambahan dicatat dari hasil pengujian program.  
-
-Karena jumlah data hanya enam angka, waktu eksekusinya mungkin sangat kecil sehingga belum cukup untuk menentukan algoritma yang paling efisien secara umum.
+Ketiga algoritma berhasil mengurutkan 10 angka dengan hasil yang sama. Selection Sort memiliki waktu eksekusi tercepat, yaitu 0.00000200 detik. Sementara itu, Bubble Sort dan Insertion Sort membutuhkan waktu 0.00000300 detik. Penggunaan memori Bubble Sort dan Insertion Sort sebesar 80 byte, sedangkan Selection Sort sebesar 84 byte.
 
 ## 7. Kesimpulan
-Ketiga algoritma dapat digunakan untuk mengurutkan angka dari kecil ke besar. Perbandingan waktu eksekusi dan penggunaan memori berdasarkan data pengujian dapat digunakan untuk melihat perbedaan ketiganya. Untuk memperoleh perbandingan yang lebih jelas, pengujian dapat dilakukan dengan jumlah data yang lebih banyak.
+Berdasarkan pengujian, ketiga algoritma berhasil mengurutkan angka dengan benar. Selection Sort memperoleh waktu eksekusi paling cepat, yaitu 0.00000200 detik. Sementara itu, Bubble Sort dan Insertion Sort membutuhkan waktu 0.00000300 detik. Dari segi penggunaan memori, Bubble Sort dan Insertion Sort menggunakan 80 byte, sedangkan Selection Sort menggunakan 84 byte.
 
 ## 8. Rekomendasi
-Untuk pengurutan data dalam jumlah kecil, Bubble Sort dapat digunakan karena cara kerjanya sederhana dan mudah dipahami. Namun, untuk data berjumlah besar, Merge Sort atau Quick Sort lebih direkomendasikan karena umumnya lebih efisien. Merge Sort membutuhkan memori tambahan, sedangkan Quick Sort biasanya lebih hemat memori tambahan, tetapi kinerjanya bergantung pada pemilihan pivot.
+Berdasarkan hasil pengujian, Selection Sort dapat direkomendasikan untuk data yang digunakan dalam percobaan ini karena memiliki waktu eksekusi paling cepat. Namun, jika mempertimbangkan penggunaan memori, Bubble Sort dan Insertion Sort lebih rendah. Pemilihan algoritma sebaiknya disesuaikan dengan jumlah data dan kebutuhan pengurutan.
