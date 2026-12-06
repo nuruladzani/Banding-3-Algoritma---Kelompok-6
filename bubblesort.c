@@ -14,9 +14,10 @@ int main() {
         
     }
 
+    // mulai hitung waktu
     waktuMulai = clock();
 
-    // Proses Bubble Sort
+    // proses bubble sort
     for (i = 0; i < 10 - 1; i++) {
         for (j = 0; j < 10 - i - 1; j++) {
             if (angka[j] > angka[j + 1]) {
@@ -27,6 +28,7 @@ int main() {
         }
     }
 
+    // selesai hitung waktu
     waktuSelesai = clock();
     waktuEksekusi = (double)(waktuSelesai - waktuMulai) / CLOCKS_PER_SEC;
 
@@ -35,6 +37,7 @@ int main() {
         printf("%d ", angka[i]);
     }
 
+    // hitung memori
     memori = sizeof(angka) + sizeof(i) + sizeof(j) + sizeof(sementara)
            + sizeof(waktuMulai) + sizeof(waktuSelesai)
            + sizeof(waktuEksekusi) + sizeof(memori);
