@@ -38,6 +38,7 @@ int main() {
         printf("%d ", angka[i]);
     }
 
+    // hitung memori
     memori = sizeof(angka) + sizeof(i) + sizeof(j) + sizeof(sementara)
            + sizeof(waktuMulai) + sizeof(waktuSelesai)
            + sizeof(waktuEksekusi) + sizeof(memori);
