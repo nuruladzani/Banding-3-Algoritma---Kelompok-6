@@ -13,8 +13,10 @@ int main() {
         printf("%d ", angka[i]);
     }
 
+    // mulai hitung waktu
     waktuMulai = clock();
 
+    // proses insertion
     for (i = 1; i < 10; i++) {
         sementara = angka[i];
         j = i - 1;
@@ -27,6 +29,7 @@ int main() {
         angka[j + 1] = sementara;
     }
 
+    // selesai hitung waktu
     waktuSelesai = clock();
     waktuEksekusi = (double)(waktuSelesai - waktuMulai) / CLOCKS_PER_SEC;
 
