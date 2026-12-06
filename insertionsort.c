@@ -44,7 +44,7 @@ int main() {
            + sizeof(waktuEksekusi) + sizeof(memori);
 
     printf("\nWaktu eksekusi: %.8f detik", waktuEksekusi);
-    printf("\nPenggunaan memori: %lu byte\n", memori);
+    printf("\nPenggunaan memori: %u byte\n", memori);
 
     return 0;
 }
