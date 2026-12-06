@@ -6,7 +6,7 @@ int main() {
     int i, j, sementara;
     clock_t waktuMulai, waktuSelesai;
     double waktuEksekusi;
-    unsigned long memori;
+    unsigned memori;
 
     printf("Sebelum diurutkan: ");
     for (i = 0; i < 10; i++) {
