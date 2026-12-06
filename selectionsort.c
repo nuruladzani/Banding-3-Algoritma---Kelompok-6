@@ -13,8 +13,10 @@ int main() {
         printf("%d ", angka[i]);
     }
 
+    // mulai hitung waktu
     waktuMulai = clock();
-    
+
+    // proses selection
     for (i = 0; i < 10 - 1; i++) {
         min = i;
 
@@ -29,6 +31,7 @@ int main() {
         angka[min] = sementara;
     }
 
+    // selesai hitung waktu
     waktuSelesai = clock();
     waktuEksekusi = (double)(waktuSelesai - waktuMulai) / CLOCKS_PER_SEC;
 
@@ -37,6 +40,7 @@ int main() {
         printf("%d ", angka[i]);
     }
 
+    // hitung memori
     memori = sizeof(angka) + sizeof(i) + sizeof(j) + sizeof(min)
            + sizeof(sementara) + sizeof(waktuMulai) + sizeof(waktuSelesai)
            + sizeof(waktuEksekusi) + sizeof(memori);
