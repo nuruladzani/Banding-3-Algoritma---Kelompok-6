@@ -11,7 +11,6 @@ int main() {
     printf("Sebelum diurutkan: ");
     for (i = 0; i < 10; i++) {
         printf("%d ", angka[i]);
-        
     }
 
     // mulai hitung waktu
